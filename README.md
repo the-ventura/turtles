@@ -87,12 +87,12 @@ If you prefer manual installation:
 ### Step 1: Download Bootstrap and Installer
 
 ```lua
--- Download bootstrap script
-wget <url>/bootstrap.lua bootstrap.lua
--- Or: pastebin get <id> bootstrap.lua
+-- Download installer script
+wget <url>/installer.lua installer.lua
+-- Or: pastebin get <id> installer.lua
 
--- Run bootstrap to get installer
-bootstrap.lua
+-- Run installer to get installer
+installer.lua
 ```
 
 ### Step 2: Install Components

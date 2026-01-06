@@ -1,0 +1,52 @@
+{
+  "version": "1.0.0",
+  "files": {
+    "coordinator": [
+      "coordinator.lua",
+      "lib/minerals.lua",
+      "lib/coords.lua",
+      "lib/comm.lua",
+      "lib/pathfinding.lua",
+      "lib/monitor_utils.lua"
+    ],
+    "turtle": [
+      "turtle_miner.lua",
+      "lib/minerals.lua",
+      "lib/coords.lua",
+      "lib/comm.lua",
+      "lib/pathfinding.lua",
+      "lib/monitor_utils.lua"
+    ],
+    "monitor": [
+      "monitor_dashboard.lua",
+      "lib/minerals.lua",
+      "lib/coords.lua",
+      "lib/comm.lua",
+      "lib/pathfinding.lua",
+      "lib/monitor_utils.lua"
+    ],
+    "utils": [
+      "request_client.lua",
+      "check_setup.lua"
+    ],
+    "all": [
+      "coordinator.lua",
+      "turtle_miner.lua",
+      "monitor_dashboard.lua",
+      "request_client.lua",
+      "check_setup.lua",
+      "lib/minerals.lua",
+      "lib/coords.lua",
+      "lib/comm.lua",
+      "lib/pathfinding.lua",
+      "lib/monitor_utils.lua"
+    ]
+  },
+  "depends": {
+    "coordinator": ["lib"],
+    "turtle": ["lib"],
+    "monitor": ["lib"],
+    "all": ["lib"]
+  }
+}
+
